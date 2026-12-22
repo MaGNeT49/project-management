@@ -1,0 +1,16 @@
+# Временные файлы Office
+~$*
+*.tmp
+
+# Сборка .NET
+bin/
+obj/
+
+# Редакторы и система
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store
